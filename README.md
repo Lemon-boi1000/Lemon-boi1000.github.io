@@ -1,11 +1,26 @@
-# kurian-site
+# lemon-boi1000.github.io
 
-Kurian Martin's one-page personal site. Plain HTML and CSS, no JavaScript, no dependencies.
+My personal site: https://lemon-boi1000.github.io/
 
-- Live: https://lemon-boi1000.github.io/
-- Check: `node scripts/check.mjs` (Node 24, built-ins only). Exits 1 and lists failures if any check fails.
-- Preview: open `site/index.html` in a browser.
+One page, plain HTML and CSS. No framework, no build step, no JavaScript. Fonts are self-hosted (Schibsted Grotesk, IBM Plex Mono, Newsreader).
 
-## Deploy
+## Layout
 
-Every push to `main` publishes `site/` to GitHub Pages through `.github/workflows/pages.yml`. Only `site/` is published; `scripts/` and this README stay out of it. Run the check before pushing.
+```
+site/       everything that gets published
+scripts/    check.mjs, a small lint for the page
+```
+
+## Working on it
+
+Open `site/index.html` in a browser. That's the whole dev setup.
+
+Before pushing:
+
+```
+node scripts/check.mjs
+```
+
+It checks structure, contrast in both themes, page weight, and a few rules I set for myself (one serif word, no scripts, no font CDNs). Node 24, no dependencies.
+
+Pushing to `main` deploys `site/` to GitHub Pages via `.github/workflows/pages.yml`.
